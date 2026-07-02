@@ -1,0 +1,3 @@
+# Mock mode runs on the standard library alone.
+# requests is only needed for --llm mode (Anthropic Messages API).
+requests>=2.31

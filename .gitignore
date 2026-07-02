@@ -1,0 +1,7 @@
+__pycache__/
+data/
+models/
+*.png
+board.json
+workspace/
+.env
