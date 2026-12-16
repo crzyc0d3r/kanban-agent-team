@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="976" height="992" viewBox="0 0 976 992" role="img" aria-labelledby="title description">
+  <title id="title">Coordinating four software agents on a Kanban board workflow from Goal to workspace/ artifacts</title>
+  <desc id="description">Goal → PM agent: plan. PM agent: plan → Kanban board board.json (linked tasks). Kanban board board.json → Backend agent (next ready task + upstream summaries). Backend agent → Kanban board board.json (handoff summary + backend.py). Kanban board board.json → Frontend agent (reads backend summary). Frontend agent → Kanban board board.json (handoff summary + index.html). Kanban board board.json → Tester agent (reads both summaries). Tester agent → Kanban board board.json (test_report.md). Kanban board board.json → workspace/ artifacts.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+  </defs>
+  <rect x="1" y="1" width="974" height="990" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M361.61,68.29 C361.61,78.43 361.61,89.77 361.61,100.65" class="edge-bg"/><path d="M361.61,68.29 C361.61,78.43 361.61,89.77 361.61,100.65" class="edge"/><polygon class="arrow" points="365.21,100.31 361.61,110.61 358,100.31"/></g>
+    <g class="gray"><path d="M361.61,183.41 C361.61,203.6 361.61,229.77 361.61,252.56" class="edge-bg"/><path d="M361.61,183.41 C361.61,203.6 361.61,229.77 361.61,252.56" class="edge"/><polygon class="arrow" points="365.21,252.35 361.61,262.65 358,252.35"/></g>
+    <g class="gray"><path d="M461.59,319.78 C492.34,328.51 524.01,342.76 546.61,365.99 559.13,378.86 570.37,421.23 577.72,455.3" class="edge-bg"/><path d="M461.59,319.78 C492.34,328.51 524.01,342.76 546.61,365.99 559.13,378.86 570.37,421.23 577.72,455.3" class="edge"/><polygon class="arrow" points="581.16,454.14 579.73,464.96 574.11,455.61"/></g>
+    <g class="gray"><path d="M483.69,473.97 C476.9,472.25 470.16,470.58 463.61,468.99 416.33,457.58 387.18,483.83 356.61,445.99 336.84,421.52 338.32,386.04 344.63,356.93" class="edge-bg"/><path d="M483.69,473.97 C476.9,472.25 470.16,470.58 463.61,468.99 416.33,457.58 387.18,483.83 356.61,445.99 336.84,421.52 338.32,386.04 344.63,356.93" class="edge"/><polygon class="arrow" points="341.11,356.16 347.09,347.04 348.1,357.9"/></g>
+    <g class="gray"><path d="M342.47,343.3 C320.64,391.54 292.38,476.52 328.61,536.99 359.18,588 415.75,621.22 468.14,642.25" class="edge-bg"/><path d="M342.47,343.3 C320.64,391.54 292.38,476.52 328.61,536.99 359.18,588 415.75,621.22 468.14,642.25" class="edge"/><polygon class="arrow" points="469.37,638.86 477.68,645.92 466.78,645.58"/></g>
+    <g class="gray"><path d="M481.24,659.16 C357.18,638.04 162.72,596.29 121.61,536.99 69.94,462.48 171.59,392.59 258.13,349.61" class="edge-bg"/><path d="M481.24,659.16 C357.18,638.04 162.72,596.29 121.61,536.99 69.94,462.48 171.59,392.59 258.13,349.61" class="edge"/><polygon class="arrow" points="256.39,346.45 267.23,345.18 259.54,352.93"/></g>
+    <g class="gray"><path d="M261.75,311.5 C214.86,318.61 160.81,333.87 121.61,365.99 29.06,441.83 -41.5,522.77 29.61,618.99 83.45,691.84 334.57,746.45 480.59,772.68" class="edge-bg"/><path d="M261.75,311.5 C214.86,318.61 160.81,333.87 121.61,365.99 29.06,441.83 -41.5,522.77 29.61,618.99 83.45,691.84 334.57,746.45 480.59,772.68" class="edge"/><polygon class="arrow" points="481,769.1 490.51,774.45 479.74,776.19"/></g>
+    <g class="gray"><path d="M656.84,756.66 C675.49,744.51 693.73,728.98 705.61,709.99 759.71,623.51 766.99,394.51 742.61,365.99 708.72,326.35 575.03,312.74 475.53,308.15" class="edge-bg"/><path d="M656.84,756.66 C675.49,744.51 693.73,728.98 705.61,709.99 759.71,623.51 766.99,394.51 742.61,365.99 708.72,326.35 575.03,312.74 475.53,308.15" class="edge"/><polygon class="arrow" points="475.49,311.76 465.35,307.72 475.8,304.56"/></g>
+    <g class="gray"><path d="M461.18,314.09 C563.89,323.6 716.36,341.27 769.61,365.99 852.43,404.45 923.61,410.68 923.61,501.99 923.61,501.99 923.61,501.99 923.61,791.98 923.61,835.98 819.07,866.02 726.44,884" class="edge-bg"/><path d="M461.18,314.09 C563.89,323.6 716.36,341.27 769.61,365.99 852.43,404.45 923.61,410.68 923.61,501.99 923.61,501.99 923.61,501.99 923.61,791.98 923.61,835.98 819.07,866.02 726.44,884" class="edge"/><polygon class="arrow" points="727.23,887.52 716.44,885.89 725.89,880.44"/></g>
+    <g class="ink"><rect class="node" x="288.61" y="-0.01" width="146" height="68" rx="14"/><circle class="well" cx="319.61" cy="33.99" r="20"/><use xlink:href="#i-doc" transform="translate(306.41,20.79) scale(.55)"/><text x="382.61" y="39.99" class="main">Goal</text></g>
+    <g class="violet"><rect class="node" x="258.11" y="114.99" width="207" height="68" rx="14"/><circle class="well" cx="289.11" cy="148.99" r="20"/><use xlink:href="#i-chip" transform="translate(275.91,135.79) scale(.55)"/><text x="382.61" y="154.99" class="main">PM agent: plan</text></g>
+    <g class="green"><rect class="node" x="262.11" y="266.99" width="199" height="76" rx="14"/><circle class="well" cx="293.11" cy="304.99" r="20"/><use xlink:href="#i-db" transform="translate(279.91,291.79) scale(.55)"/><text x="382.61" y="299.49" class="main">Kanban board</text><text x="382.61" y="322.49" class="sub">board.json</text></g>
+    <g class="violet"><rect class="node" x="484.11" y="468.99" width="205" height="68" rx="14"/><circle class="well" cx="515.11" cy="502.99" r="20"/><use xlink:href="#i-chip" transform="translate(501.91,489.79) scale(.55)"/><text x="607.61" y="508.99" class="main">Backend agent</text></g>
+    <g class="violet"><rect class="node" x="481.61" y="641.99" width="210" height="68" rx="14"/><circle class="well" cx="512.61" cy="675.99" r="20"/><use xlink:href="#i-chip" transform="translate(499.41,662.79) scale(.55)"/><text x="607.61" y="681.99" class="main">Frontend agent</text></g>
+    <g class="violet"><rect class="node" x="494.61" y="756.98" width="184" height="68" rx="14"/><circle class="well" cx="525.61" cy="790.98" r="20"/><use xlink:href="#i-chip" transform="translate(512.41,777.78) scale(.55)"/><text x="607.61" y="796.98" class="main">Tester agent</text></g>
+    <g class="ink"><rect class="node" x="461.11" y="871.98" width="251" height="68" rx="14"/><circle class="well" cx="492.11" cy="905.98" r="20"/><use xlink:href="#i-check" transform="translate(478.91,892.78) scale(.55)"/><text x="607.61" y="911.98" class="main">workspace/ artifacts</text></g>
+    <g class="gray"><rect class="pill" x="365.61" y="209.99" width="112" height="30" rx="10"/><text x="421.61" y="230.59" class="badge">linked tasks</text></g>
+    <g class="gray"><rect class="pill" x="578.85" y="369.99" width="156" height="72" rx="10"/><text x="656.85" y="390.59" class="badge">next ready task +</text><text x="656.85" y="411.59" class="badge">upstream</text><text x="656.85" y="432.59" class="badge">summaries</text></g>
+    <g class="gray"><rect class="pill" x="360.61" y="380.49" width="176" height="51" rx="10"/><text x="448.61" y="401.09" class="badge">handoff summary +</text><text x="448.61" y="422.09" class="badge">backend.py</text></g>
+    <g class="gray"><rect class="pill" x="332.61" y="477.49" width="134" height="51" rx="10"/><text x="399.61" y="498.09" class="badge">reads backend</text><text x="399.61" y="519.09" class="badge">summary</text></g>
+    <g class="gray"><rect class="pill" x="125.61" y="477.49" width="176" height="51" rx="10"/><text x="213.61" y="498.09" class="badge">handoff summary +</text><text x="213.61" y="519.09" class="badge">index.html</text></g>
+    <g class="gray"><rect class="pill" x="33.61" y="563.99" width="106" height="51" rx="10"/><text x="86.61" y="584.59" class="badge">reads both</text><text x="86.61" y="605.59" class="badge">summaries</text></g>
+    <g class="gray"><rect class="pill" x="752.58" y="574.49" width="136" height="30" rx="10"/><text x="820.58" y="595.09" class="badge">test_report.md</text></g>
+  </g>
+</svg>

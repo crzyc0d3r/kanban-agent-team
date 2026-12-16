@@ -1,7 +1,8 @@
-# kanban-agent-team
+# Coordinating four software agents on a Kanban board
 
-A 4-agent software team — project manager, backend developer, frontend developer, tester —
-coordinated by a **shared kanban board**, in a few hundred lines of Python.
+A project manager, backend developer, frontend developer and tester
+coordinate through a shared Kanban board. Run the offline examples to
+see how one agent's handoff summary becomes the next agent's input.
 
 ## The idea
 
@@ -27,7 +28,7 @@ In the setup that inspired this, the backend agent's reliability came from givin
 Telegram. Both are natural extensions here: swap the backend agent's implementation for
 InsForge CLI calls, and put a chat front-end in front of `orchestrator.py`.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 |------|----------------|
@@ -39,18 +40,7 @@ InsForge CLI calls, and put a chat front-end in front of `orchestrator.py`.
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    G[Goal] --> PM[PM agent: plan]
-    PM -->|linked tasks| KB[(Kanban board<br/>board.json)]
-    KB -->|next ready task + upstream summaries| BE[Backend agent]
-    BE -->|handoff summary + backend.py| KB
-    KB -->|reads backend summary| FE[Frontend agent]
-    FE -->|handoff summary + index.html| KB
-    KB -->|reads both summaries| QA[Tester agent]
-    QA -->|test_report.md| KB
-    KB --> OUT[workspace/ artifacts]
-```
+![Coordinating four software agents on a Kanban board workflow from Goal to workspace/ artifacts](docs/architecture.svg)
 
 ## Run
 
